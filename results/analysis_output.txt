@@ -1,0 +1,121 @@
+===== Research Question 1 =====
+Global extent 1985: 14680644 ha
+Global extent 2025: 14728363 ha
+Change: 47719 ha ( 0.33 % )
+Lowest year: 2014 14515724 ha
+Highest year: 1996 14916686 ha
+Change by region, 1985 to 2025:
+   Asia -116891 ha ( -1.88 % )
+   Africa -16131 ha ( -0.55 % )
+   North America 7134 ha ( 0.36 % )
+   South America 6663 ha ( 0.34 % )
+   Oceania 166944 ha ( 10.55 % )
+Worst net year: 1999 -185357 ha
+Largest net losses:
+   cnty_name  net_change  percent_change
+   Indonesia     -204372       -6.098989
+     Myanmar     -145755      -20.700424
+    Malaysia      -38983       -6.511079
+     Nigeria      -31213       -3.789107
+        Cuba      -27211       -6.635583
+    Suriname      -16706      -18.506497
+      Guinea      -16040       -6.837257
+    Cameroon      -15129       -6.933198
+  Madagascar      -11239       -4.121092
+Sierra Leone      -10241       -6.867623
+Largest net gains:
+               cnty_name  net_change  percent_change
+                   China       14988      145.571096
+                  Brazil       16502        1.555978
+United States of America       17834        7.598280
+                Viet Nam       19144       13.552986
+           Guinea-Bissau       27031       10.339196
+                 Senegal       34943       28.297135
+                Pakistan       43968      113.071879
+             Philippines       47343       18.461988
+                   India      117961       33.789354
+               Australia      139650       15.025079
+Moran's I for percent change 1985-2025: 0.085  p-value: 0.01  countries: 80
+===== Research Question 2 =====
+ML table rows: 2801  countries: 81
+Validation results (train to 2014, validate 2015-2018):
+                                 model  mae_percent  mae_hectares
+                  Baseline (no change)        0.757       775.284
+                     Linear Regression        0.693       832.522
+           Decision Tree (max_depth=2)        0.811       848.188
+           Decision Tree (max_depth=4)        0.786       818.469
+           Decision Tree (max_depth=8)        0.983      1125.547
+ Random Forest (50 trees, max_depth=4)        0.709       730.283
+ Random Forest (50 trees, max_depth=8)        0.780       838.825
+Random Forest (200 trees, max_depth=4)        0.720       730.186
+Random Forest (200 trees, max_depth=8)        0.783       831.464
+Best model on validation: Linear Regression
+Test results (train to 2018, test 2019-2025):
+                                 model  mae_percent  mae_hectares
+                  Baseline (no change)        0.900      1034.693
+                     Linear Regression        0.683       882.508
+           Decision Tree (max_depth=2)        0.744       984.402
+           Decision Tree (max_depth=4)        0.700       883.767
+           Decision Tree (max_depth=8)        0.784       882.029
+ Random Forest (50 trees, max_depth=4)        0.671       838.995
+ Random Forest (50 trees, max_depth=8)        0.697       878.027
+Random Forest (200 trees, max_depth=4)        0.664       829.939
+Random Forest (200 trees, max_depth=8)        0.693       866.038
+Linear Regression coefficients (trained on all years):
+   last_change 0.2357
+   avg_change_5 0.4627
+   Africa -0.0969
+   Asia 0.1935
+   North America -0.0653
+   Oceania 0.0413
+   South America -0.0726
+Region-year predictions are off by 0.279 % on average (max 1.096 %)
+===== Research Question 3 =====
+Largest projected losses 2025-2030:
+   cnty_name  projected_change  projected_percent
+      Mexico         -20534.24              -2.60
+Sierra Leone          -5848.31              -4.21
+    Viet Nam          -5765.82              -3.59
+     Nigeria          -5049.24              -0.64
+    Suriname          -4952.20              -6.73
+        Cuba          -4911.21              -1.28
+     Bahamas          -4264.29              -7.95
+      Guinea          -3019.11              -1.38
+Largest projected gains 2025-2030:
+       cnty_name  projected_change  projected_percent
+Papua New Guinea           6997.77               1.43
+        Thailand           7354.11               2.82
+          Brazil          10714.36               0.99
+        Malaysia          11202.80               2.00
+     Philippines          15234.29               5.01
+           India          23912.21               5.12
+       Australia          49490.29               4.63
+       Indonesia          99471.72               3.16
+Global 2025: 14728363  projected 2030: 14956553  change: 228190
+Region comparison (hectares per 5 years):
+   Asia  2020-2025: 55904  average 5-yr 2000-2025: -6863  projected 2025-2030: 174771
+   Africa  2020-2025: -9294  average 5-yr 2000-2025: -11350  projected 2025-2030: -1228
+   North America  2020-2025: -35575  average 5-yr 2000-2025: -6440  projected 2025-2030: -24680
+   South America  2020-2025: 12267  average 5-yr 2000-2025: 600  projected 2025-2030: 18274
+   Oceania  2020-2025: 65465  average 5-yr 2000-2025: 22957  projected 2025-2030: 61053
+Moran's I for projected percent change 2025-2030: 0.303  p-value: 0.001
+  Projected High-High : ['United Arab Emirates', 'Qatar', 'India', 'Pakistan', 'Iran,  Islamic Republic of', 'Yemen', 'Saudi Arabia']
+  Projected Low-Low : ['Benin', 'Nigeria', 'Togo', 'Ghana', "Côte d'Ivoire", 'Liberia']
+===== Research Question 4 =====
+Countries with boundaries used: 80
+Global Moran's I: 0.181  expected: -0.013  p-value: 0.006
+Moran's I for loss (yes/no): 0.26  p-value: 0.002
+Countries that lost mangroves 2000-2020: 32 of 80
+  k = 3  Moran's I: 0.225  p-value: 0.004
+  k = 6  Moran's I: 0.132  p-value: 0.01
+  k = 8  Moran's I: 0.096  p-value: 0.02
+Local clusters:
+cluster
+Not significant    62
+Low-Low            12
+High-High           5
+Low-High            1
+   High-High : ['United Arab Emirates', 'Qatar', 'Oman', 'Iran,  Islamic Republic of', 'Saudi Arabia']
+   Low-Low : ['Indonesia', 'Haiti', 'Dominican Republic', 'Bahamas', 'Venezuela', 'Jamaica', 'Cuba', 'Thailand', 'Viet Nam', 'Malaysia', 'Brunei', 'Trinidad and Tobago']
+   High-Low : []
+   Low-High : ['Yemen']

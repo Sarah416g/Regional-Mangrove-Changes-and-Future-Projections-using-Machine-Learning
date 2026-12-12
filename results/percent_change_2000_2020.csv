@@ -1,0 +1,81 @@
+name,iso_a3,continent,iso,cnty_name,region,start_area,end_area,net_change,percent_change,lost,cluster
+Fiji,FJI,Oceania,FJI,Fiji,Oceania,49699,52350,2651,5.33411135032898,0,Not significant
+Tanzania,TZA,Africa,TZA,United Republic of Tanzania,Africa,110603,109000,-1603,-1.4493277759192789,1,Not significant
+United States of America,USA,North America,USA,United States of America,North America,239882,248183,8301,3.460451388599395,0,Not significant
+Papua New Guinea,PNG,Oceania,PNG,Papua New Guinea,Oceania,480353,486240,5887,1.2255570382614454,0,Not significant
+Indonesia,IDN,Asia,IDN,Indonesia,Asia,3253709,3124109,-129600,-3.983146618213245,1,Low-Low
+Dem. Rep. Congo,COD,Africa,COD,Democratic Republic of the Congo,Africa,19497,19177,-320,-1.6412781453556957,1,Not significant
+Somalia,SOM,Africa,SOM,Somalia,Africa,3469,3693,224,6.457192274430672,0,Not significant
+Kenya,KEN,Africa,KEN,Kenya,Africa,50268,50875,607,1.2075276517864246,0,Not significant
+Sudan,SDN,Africa,SDN,Sudan,Africa,357,469,112,31.372549019607842,0,Not significant
+Haiti,HTI,North America,HTI,Haiti,North America,17440,16368,-1072,-6.146788990825688,1,Low-Low
+Dominican Rep.,DOM,North America,DOM,Dominican Republic,North America,21520,20625,-895,-4.158921933085502,1,Low-Low
+Bahamas,BHS,North America,BHS,Bahamas,North America,56062,57588,1526,2.7219863722307447,0,Low-Low
+Timor-Leste,TLS,Asia,TLS,East Timor,Asia,1799,1563,-236,-13.11839911061701,1,Not significant
+South Africa,ZAF,Africa,ZAF,South Africa,Africa,1844,1956,112,6.073752711496746,0,Not significant
+Mexico,MEX,North America,MEX,Mexico,North America,806964,827165,20201,2.503333482038852,0,Not significant
+Brazil,BRA,South America,BRA,Brazil,South America,1071287,1069804,-1483,-0.13843162476535234,1,Not significant
+Peru,PER,South America,PER,Peru,South America,4332,4889,557,12.857802400738688,0,Not significant
+Colombia,COL,South America,COL,Colombia,South America,280955,282175,1220,0.4342332401986083,0,Not significant
+Panama,PAN,North America,PAN,Panama,North America,174568,173175,-1393,-0.7979698455616149,1,Not significant
+Costa Rica,CRI,North America,CRI,Costa Rica,North America,39363,39347,-16,-0.04064730838604781,1,Not significant
+Nicaragua,NIC,North America,NIC,Nicaragua,North America,63843,64373,530,0.830161489904923,0,Not significant
+Honduras,HND,North America,HND,Honduras,North America,51274,50492,-782,-1.5251394468931623,1,Not significant
+El Salvador,SLV,North America,SLV,El Salvador,North America,35801,35665,-136,-0.3798776570486858,1,Not significant
+Guatemala,GTM,North America,GTM,Guatemala,North America,21764,21866,102,0.46866384855725046,0,Not significant
+Belize,BLZ,North America,BLZ,Belize,North America,49874,52700,2826,5.6662790231383084,0,Not significant
+Venezuela,VEN,South America,VEN,Venezuela,South America,276577,273243,-3334,-1.2054509232510295,1,Low-Low
+Guyana,GUY,South America,GUY,Guyana,South America,31463,29527,-1936,-6.153259384038394,1,Not significant
+Suriname,SUR,South America,SUR,Suriname,South America,95211,85733,-9478,-9.954732121288506,1,Not significant
+Ecuador,ECU,South America,ECU,Ecuador,South America,147935,154937,7002,4.733159833710751,0,Not significant
+Puerto Rico,PRI,North America,PRI,Puerto Rico,North America,8061,7911,-150,-1.8608113137327873,1,Not significant
+Jamaica,JAM,North America,JAM,Jamaica,North America,11093,10562,-531,-4.78680248805553,1,Low-Low
+Cuba,CUB,North America,CUB,Cuba,North America,415816,387748,-28068,-6.750101006214288,1,Low-Low
+Senegal,SEN,Africa,SEN,Senegal,Africa,123196,148423,25227,20.47712588071041,0,Not significant
+Mauritania,MRT,Africa,MRT,Mauritania,Africa,44,214,170,386.3636363636364,0,Not significant
+Benin,BEN,Africa,BEN,Benin,Africa,2244,2149,-95,-4.233511586452763,1,Not significant
+Nigeria,NGA,Africa,NGA,Nigeria,Africa,841281,803617,-37664,-4.476982126067272,1,Not significant
+Cameroon,CMR,Africa,CMR,Cameroon,Africa,214049,207468,-6581,-3.074529663768576,1,Not significant
+Togo,TGO,Africa,TGO,Togo,Africa,17,25,8,47.05882352941176,0,Not significant
+Ghana,GHA,Africa,GHA,Ghana,Africa,6117,8921,2804,45.839463789439264,0,Not significant
+Côte d'Ivoire,CIV,Africa,CIV,Côte d'Ivoire,Africa,8340,7928,-412,-4.940047961630696,1,Not significant
+Guinea,GIN,Africa,GIN,Guinea,Africa,234412,221604,-12808,-5.463884101496511,1,Not significant
+Guinea-Bissau,GNB,Africa,GNB,Guinea-Bissau,Africa,280395,290433,10038,3.579949713796608,0,Not significant
+Liberia,LBR,Africa,LBR,Liberia,Africa,18879,19671,792,4.195137454314318,0,Not significant
+Sierra Leone,SLE,Africa,SLE,Sierra Leone,Africa,150208,146355,-3853,-2.565109714529186,1,Not significant
+Congo,COG,Africa,COG,Congo-Brazzaville,Africa,2727,2932,205,7.517418408507518,0,Not significant
+Gabon,GAB,Africa,GAB,Gabon,Africa,184996,190088,5092,2.7524919457718005,0,Not significant
+Eq. Guinea,GNQ,Africa,GNQ,Equatorial Guinea,Africa,26644,25963,-681,-2.5559225341540306,1,Not significant
+Mozambique,MOZ,Africa,MOZ,Mozambique,Africa,315533,299922,-15611,-4.947501529158598,1,Not significant
+Angola,AGO,Africa,AGO,Angola,Africa,25645,28567,2922,11.394033924741665,0,Not significant
+Madagascar,MDG,Africa,MDG,Madagascar,Africa,279255,255711,-23544,-8.431003921147338,1,Not significant
+Gambia,GMB,Africa,GMB,The Gambia,Africa,62737,69199,6462,10.300141862059071,0,Not significant
+United Arab Emirates,ARE,Asia,ARE,United Arab Emirates,Asia,2374,7922,5548,233.69839932603202,0,High-High
+Qatar,QAT,Asia,QAT,Qatar,Asia,89,794,705,792.1348314606741,0,High-High
+Oman,OMN,Asia,OMN,Oman,Asia,245,475,230,93.87755102040816,0,High-High
+Vanuatu,VUT,Oceania,VUT,Vanuatu,Oceania,2068,2229,161,7.785299806576402,0,Not significant
+Cambodia,KHM,Asia,KHM,Cambodia,Asia,43596,36662,-6934,-15.905128910909259,1,Not significant
+Thailand,THA,Asia,THA,Thailand,Asia,244475,258340,13865,5.67133653747827,0,Low-Low
+Myanmar,MMR,Asia,MMR,Myanmar,Asia,670554,564654,-105900,-15.792911532851942,1,Not significant
+Vietnam,VNM,Asia,VNM,Viet Nam,Asia,161999,171296,9297,5.73892431434762,0,Low-Low
+India,IND,Asia,IND,India,Asia,363233,439478,76245,20.990658888371925,0,Not significant
+Bangladesh,BGD,Asia,BGD,Bangladesh,Asia,428199,431671,3472,0.8108379515131983,0,Not significant
+Pakistan,PAK,Asia,PAK,Pakistan,Asia,46572,73760,27188,58.378424804603625,0,Not significant
+Iran,IRN,Asia,IRN,"Iran,  Islamic Republic of",Asia,7112,9846,2734,38.44206974128234,0,High-High
+New Caledonia,NCL,Oceania,NCL,New Caledonia,Oceania,27261,29234,1973,7.237445434870328,0,Not significant
+Solomon Is.,SLB,Oceania,SLB,Solomon Islands,Oceania,51645,59711,8066,15.618162455223159,0,Not significant
+New Zealand,NZL,Oceania,NZL,New Zealand,Oceania,25956,28679,2723,10.490830636461704,0,Not significant
+Australia,AUS,Oceania,AUS,Australia,Oceania,981792,1008293,26501,2.6992479058700827,0,Not significant
+Sri Lanka,LKA,Asia,LKA,Sri Lanka,Asia,9833,12062,2229,22.66856503610292,0,Not significant
+China,CHN,Asia,CHN,China,Asia,11509,21978,10469,90.96359370927101,0,Not significant
+Taiwan,TWN,Asia,TWN,"Taiwan,  Province of China",Asia,142,483,341,240.14084507042256,0,Not significant
+Philippines,PHL,Asia,PHL,Philippines,Asia,268932,291729,22797,8.476864039980367,0,Not significant
+Malaysia,MYS,Asia,MYS,Malaysia,Asia,587724,563390,-24334,-4.140378817267969,1,Low-Low
+Brunei,BRN,Asia,BRN,Brunei,Asia,13855,13156,-699,-5.045110068567304,1,Low-Low
+Eritrea,ERI,Africa,ERI,Eritrea,Africa,6357,7046,689,10.838445807770961,0,Not significant
+Japan,JPN,Asia,JPN,Japan,Asia,935,926,-9,-0.9625668449197862,1,Not significant
+Yemen,YEM,Asia,YEM,Yemen,Asia,1302,1628,326,25.038402457757297,0,Low-High
+Saudi Arabia,SAU,Asia,SAU,Saudi Arabia,Asia,3658,5592,1934,52.87042099507928,0,High-High
+Egypt,EGY,Africa,EGY,Egypt,Africa,161,200,39,24.22360248447205,0,Not significant
+Djibouti,DJI,Africa,DJI,Djibouti,Africa,492,542,50,10.16260162601626,0,Not significant
+Trinidad and Tobago,TTO,North America,TTO,Trinidad and Tobago,North America,7568,7534,-34,-0.4492600422832981,1,Low-Low
